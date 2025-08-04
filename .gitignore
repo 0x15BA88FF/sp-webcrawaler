@@ -1,4 +1,6 @@
 # Build and Release Folders
+data/
+output/
 build/
 bin-debug/
 bin-release/
